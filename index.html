@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REAL TRUTH IS ALWAYS A MYSTERY</title>
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0f;
+      background-image: 
+        radial-gradient(circle at 20% 30%, rgba(40, 20, 60, 0.4) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(20, 40, 60, 0.3) 0%, transparent 50%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.02) 0px, rgba(255, 255, 255, 0.02) 2px, transparent 2px, transparent 8px);
+      color: #e0d8c8;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 2rem 1.5rem;
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml;utf8,<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="g"><stop offset="0%" stop-color="white" stop-opacity="0.08"/><stop offset="100%" stop-color="white" stop-opacity="0"/></radialGradient></defs><circle cx="15%" cy="20%" r="30%" fill="url(%23g)"/><circle cx="85%" cy="75%" r="25%" fill="url(%23g)"/><circle cx="50%" cy="50%" r="35%" fill="url(%23g)"/></svg>');
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+      border-bottom: 1px solid rgba(180, 150, 120, 0.25);
+      padding-bottom: 2rem;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.2rem, 8vw, 4.5rem);
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #c9b896;
+      text-shadow: 0 0 15px rgba(180, 140, 80, 0.5), 0 0 30px rgba(0, 0, 0, 0.8);
+      margin-bottom: 0.5rem;
+      word-spacing: 0.5em;
+      animation: titleGlow 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes titleGlow {
+      from { text-shadow: 0 0 10px rgba(180, 140, 80, 0.3), 0 0 20px rgba(0, 0, 0, 0.8); }
+      to { text-shadow: 0 0 20px rgba(200, 160, 100, 0.6), 0 0 40px rgba(0, 0, 0, 0.9); }
+    }
+
+    .subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.4em;
+      color: #8a7a6a;
+      margin-top: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .tagline {
+      margin-top: 1rem;
+      font-style: italic;
+      color: #a09080;
+      border-top: 1px dashed rgba(150, 130, 100, 0.3);
+      display: inline-block;
+      padding-top: 0.8rem;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 2rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid rgba(170, 140, 100, 0.4);
+      display: inline-block;
+      letter-spacing: 0.15em;
+      color: #d4c4a8;
+      text-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    }
+
+    .section-icon {
+      margin-right: 12px;
+      color: #b89a6a;
+      font-size: 1.8rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .card {
+      background: rgba(20, 15, 25, 0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(160, 130, 90, 0.25);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all 0.35s ease;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(80, 60, 40, 0.2) inset;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(200, 160, 100, 0.5);
+      box-shadow: 0 25px 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(180, 130, 70, 0.2);
+    }
+
+    .card-img {
+      height: 200px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      border-bottom: 1px solid rgba(140, 110, 70, 0.3);
+    }
+
+    .card-img::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      background: linear-gradient(to top, rgba(15, 10, 20, 0.8), transparent);
+    }
+
+    .mystery-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #d4b483;
+      padding: 4px 10px;
+      border-radius: 30px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      border: 1px solid rgba(200, 160, 100, 0.5);
+      backdrop-filter: blur(4px);
+      z-index: 2;
+    }
+
+    .card-content {
+      padding: 1.5rem 1.5rem 1.8rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      color: #dac29c;
+      letter-spacing: 0.05em;
+      line-height: 1.3;
+    }
+
+    .card .meta {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+      color: #9a8a78;
+    }
+
+    .card .meta i {
+      margin-right: 4px;
+      color: #b89860;
+    }
+
+    .card p {
+      color: #c0b8a8;
+      margin-bottom: 1rem;
+      flex-grow: 1;
+    }
+
+    .status {
+      margin-top: auto;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #b8a890;
+      border-top: 1px dashed rgba(140, 120, 90, 0.3);
+      padding-top: 12px;
+    }
+
+    .status.unsolved i { color: #c06050; }
+    .status.solved i { color: #60a070; }
+
+    .footer-quote {
+      margin-top: 3rem;
+      text-align: center;
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      color: #a09080;
+      border-top: 1px solid rgba(160, 140, 100, 0.3);
+      padding-top: 2.5rem;
+      letter-spacing: 0.1em;
+      font-style: italic;
+    }
+
+    /* Admin Panel Styles */
+    .admin-toggle {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(0,0,0,0.5);
+      color: #b89a6a;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 1000;
+      border: 1px solid #b89a6a;
+      backdrop-filter: blur(5px);
+      transition: all 0.3s;
+    }
+    .admin-toggle:hover {
+      background: #b89a6a;
+      color: #0a0a0f;
+    }
+    .admin-panel {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      width: 380px;
+      max-width: 90vw;
+      background: rgba(10, 8, 15, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1px solid #b89a6a;
+      border-radius: 16px;
+      padding: 20px;
+      z-index: 999;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+      display: none;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+    .admin-panel.active { display: block; }
+    .admin-panel h3 {
+      font-family: 'Cinzel', serif;
+      color: #dac29c;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #b89a6a;
+      padding-bottom: 8px;
+    }
+    .admin-panel label {
+      display: block;
+      margin-top: 10px;
+      color: #c0b8a8;
+      font-size: 0.85rem;
+    }
+    .admin-panel input, .admin-panel select, .admin-panel textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      background: #1a1520;
+      border: 1px solid #4a3a2a;
+      color: #e0d8c8;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+    }
+    .admin-panel button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #b89a6a;
+      color: #0a0a0f;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+      transition: 0.2s;
+    }
+    .admin-panel button:hover { background: #d4b483; }
+    .admin-note {
+      font-size: 0.7rem;
+      color: #8a7a6a;
+      margin-top: 12px;
+      text-align: center;
+    }
+    .delete-btn {
+      background: none;
+      border: none;
+      color: #a06050;
+      cursor: pointer;
+      margin-left: 10px;
+      font-size: 1.2rem;
+      vertical-align: middle;
+    }
+    .card .admin-controls {
+      margin-top: 8px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>REAL TRUTH</h1>
+    <h1 style="font-size: clamp(1.8rem, 6vw, 3.2rem); margin-top: -5px;">IS ALWAYS A MYSTERY</h1>
+    <div class="subtitle">✦ SHADOWS OF THE UNKNOWN ✦</div>
+    <div class="tagline"><i class="fas fa-skull" style="margin-right: 10px; opacity: 0.7;"></i> “Some secrets refuse to be buried.” <i class="fas fa-skull" style="margin-left: 10px; opacity: 0.7;"></i></div>
+  </header>
+
+  <!-- UNSOLVED SECTION -->
+  <div style="margin-bottom: 2.5rem;">
+    <h2 class="section-title"><i class="fas fa-question-circle section-icon"></i> UNSOLVED PHENOMENA & ENIGMAS</h2>
+  </div>
+  <div id="unsolvedGrid" class="grid"></div>
+
+  <!-- SOLVED COLD CASES SECTION -->
+  <div style="margin: 4rem 0 2.5rem;">
+    <h2 class="section-title"><i class="fas fa-hourglass-end section-icon"></i> COLD CASES · SOLVED AFTER DECADES</h2>
+  </div>
+  <div id="solvedGrid" class="grid"></div>
+
+  <div class="footer-quote">
+    <i class="fas fa-eye"></i> REAL TRUTH IS ALWAYS A MYSTERY · UNTIL IT ISN'T <i class="fas fa-eye"></i>
+    <div style="font-size: 0.8rem; margin-top: 1.5rem; opacity: 0.6; font-family: 'Inter', sans-serif; letter-spacing: 2px;">
+      <i class="far fa-clock"></i> "Justice has no expiration date." — Howard County Police Chief
+    </div>
+    <!-- Hidden admin access hint: click the eye -->
+    <div id="secretAdminTrigger" style="position: absolute; bottom: 10px; right: 10px; opacity: 0.2; cursor: pointer;" title="Admin Access">
+      <i class="fas fa-eye"></i>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN PANEL (Hidden by default) -->
+<div class="admin-toggle" id="adminToggleBtn"><i class="fas fa-cog"></i></div>
+<div class="admin-panel" id="adminPanel">
+  <h3><i class="fas fa-database"></i> Add New Case</h3>
+  <form id="addCaseForm">
+    <label>Category (section):</label>
+    <select id="caseCategory" required>
+      <option value="unsolved">Unsolved Phenomena</option>
+      <option value="solved">Cold Case Solved</option>
+    </select>
+    <label>Title:</label>
+    <input type="text" id="caseTitle" placeholder="e.g., The Buga Sphere" required>
+    <label>Badge (e.g., AVIATION, DNA):</label>
+    <input type="text" id="caseBadge" placeholder="MYSTERY" required>
+    <label>Date / Timeframe:</label>
+    <input type="text" id="caseDate" placeholder="e.g., 2014–2026" required>
+    <label>Location:</label>
+    <input type="text" id="caseLocation" placeholder="e.g., Indian Ocean" required>
+    <label>Image URL (unsplash/pexels recommended):</label>
+    <input type="text" id="caseImage" placeholder="https://...">
+    <label>Description:</label>
+    <textarea id="caseDesc" rows="3" required></textarea>
+    <label>Status Text (e.g., Still missing):</label>
+    <input type="text" id="caseStatus" required>
+    <label>Status Type:</label>
+    <select id="caseStatusType">
+      <option value="unsolved">Unsolved (Red)</option>
+      <option value="solved">Solved (Green)</option>
+    </select>
+    <button type="submit"><i class="fas fa-plus-circle"></i> Add Case</button>
+  </form>
+  <hr style="border-color:#4a3a2a; margin: 20px 0;">
+  <h3>📋 Permanent Storage Instructions</h3>
+  <p class="admin-note">Cases added here appear immediately but are saved only in your browser's memory. To permanently add a case, edit the <code>casesData</code> array in the source code (lines ~200-350). For full instructions on hosting with GitHub Pages (free) and making edits live, see the guide below the code.</p>
+  <button id="showDataBtn" style="margin-top:5px; background:#2a1f30;"><i class="fas fa-code"></i> Show Current Data (Copy to Code)</button>
+  <pre id="dataOutput" style="background:#0e0c12; padding:10px; margin-top:10px; border-radius:6px; font-size:0.7rem; max-height:200px; overflow:auto; display:none;"></pre>
+</div>
+
+<script>
+  // ==============================================
+  //  DATA STORE - EDIT THIS ARRAY TO ADD PERMANENT CASES
+  // ==============================================
+  let casesData = [
+    // UNSOLVED MYSTERIES
+    { id: 'u1', category: 'unsolved', title: 'MH370 · The Vanishing Act', badge: 'AVIATION', date: '2014–2026', location: 'Indian Ocean', image: 'https://images.pexels.com/photos/46148/aircraft-jet-landing-cloud-46148.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'Malaysia Airlines Flight MH370 vanished with 239 souls aboard. Twelve years later, even advanced seabed searches by Ocean Infinity (2025–2026) covering over 7,500 km² have found absolutely nothing — no wreckage, no closure.', statusText: 'Still missing · No explanation', statusType: 'unsolved' },
+    { id: 'u2', category: 'unsolved', title: '3I/ATLAS · Comet or Craft?', badge: 'SPACE', date: 'Discovered 2025', location: 'Interstellar', image: 'https://images.pexels.com/photos/2150/sky-space-dark-galaxy.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'This interstellar visitor baffled scientists. Harvard astrophysicist Avi Loeb pointed out 12 anomalies — including a tail that defies physics and a trajectory aiming for Jupiter\'s Lagrange point. NASA calls it a comet; others aren\'t convinced.', statusText: 'Unexplained · Alien hypothesis active', statusType: 'unsolved' },
+    { id: 'u3', category: 'unsolved', title: 'The Giza "Underground City"', badge: 'ARCHAEOLOGY', date: '2025 radar scans', location: 'Egypt', image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'Italian researchers claimed radar revealed a vast structure 4,000 feet beneath the Giza pyramids — ten times larger than the pyramids themselves. Mainstream archaeology calls it "unscientific," but the team insists the data is extraordinary.', statusText: 'Unconfirmed · Deeply controversial', statusType: 'unsolved' },
+    { id: 'u4', category: 'unsolved', title: 'The Buga Sphere', badge: 'UFO ARTIFACT', date: '2025', location: 'Colombia', image: 'https://images.pexels.com/photos/1076758/pexels-photo-1076758.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'An object that crashed in Buga, Colombia, contained a fiber-optic labyrinth and was covered in symbols resembling ancient runes. The sphere emitted energy that killed soil and made people sick. Its origin remains completely unknown.', statusText: 'Origin unknown · "Alien probe" theory', statusType: 'unsolved' },
+    { id: 'u5', category: 'unsolved', title: 'New Jersey Drone Swarms', badge: 'UAP SWARM', date: '2024–2025', location: 'USA', image: 'https://images.pexels.com/photos/247791/pexels-photo-247791.png?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'Car-sized, silent drones hovered over military bases and even a president\'s golf course. The FAA banned flights in 22 towns, but sightings continued. The White House said they were "research" but never explained who, what, or why.', statusText: 'Official explanation missing', statusType: 'unsolved' },
+    { id: 'u6', category: 'unsolved', title: 'The Alaskan Triangle', badge: 'DISAPPEARANCES', date: 'Ongoing, case 2025', location: 'Alaska', image: 'https://images.pexels.com/photos/360912/pexels-photo-360912.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'Over 20,000 people have vanished in this region since the 1970s. In 2025, a small aircraft went missing and was later found with no survivors — just the latest in a long, chilling pattern of unexplained disappearances in this electromagnetic hotspot.', statusText: 'Centuries-old mystery continues', statusType: 'unsolved' },
+    // SOLVED COLD CASES
+    { id: 's1', category: 'solved', title: 'Louisa Dunne · 58 Years', badge: 'DNA BREAKTHROUGH', date: '1967–2025', location: 'Bristol, UK', image: 'https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: '75-year-old Louisa was raped and strangled in her home in 1967. The case went cold for nearly six decades. In 2025, advanced DNA profiling matched 92-year-old Ryland Headley. It became the oldest cold case ever solved in the UK.', statusText: 'Solved July 2025 · Headley jailed for life', statusType: 'solved' },
+    { id: 's2', category: 'solved', title: 'Mary Theresa Simpson · 61 Years', badge: 'HISTORIC DNA', date: '1964–2025/26', location: 'Elmira, New York', image: 'https://images.pexels.com/photos/3014019/pexels-photo-3014019.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'At just 12 years old, Mary was murdered in 1964. The only remaining DNA was a speck invisible to the naked eye — preserved for 61 years. In a dramatic race against an ice storm, FBI agents saved the sample; genetic genealogy finally identified her killer.', statusText: 'Solved 2026 · Oldest DNA solve on record', statusType: 'solved' },
+    { id: 's3', category: 'solved', title: 'Sadie Belle Murray · 54 Years', badge: 'FAMILY REUNION', date: '1971–2025', location: 'Howard County, MD', image: 'https://images.pexels.com/photos/161408/medieval-castle-architecture-building-161408.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'A woman found unconscious in a field in 1971 died without anyone knowing her name. For 54 years, she was "Jane Doe." In 2025, forensic genealogy identified her as Sadie Belle Murray — and reunited her surviving children after 70 years apart.', statusText: 'Solved 2025 · Siblings reunited', statusType: 'solved' },
+    { id: 's4', category: 'solved', title: 'Velma Louise Silva Lee · 12+ Years', badge: 'IDENTIFIED', date: 'Missing for years, solved 2025', location: 'Napa, California', image: 'https://images.pexels.com/photos/15286/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'A human skull found in Redding in 2013 remained a "Jane Doe" for 12 years. Advanced forensic DNA and genealogy databases finally matched the remains to Velma Lee, bringing answers to a family that had waited far too long.', statusText: 'Solved 2025 · Family gets closure', statusType: 'solved' },
+    { id: 's5', category: 'solved', title: 'Geraldine Blackmon · 29 Years', badge: 'ARREST MADE', date: '1996–2025', location: 'Hopkins County, Texas', image: 'https://images.pexels.com/photos/159490/yale-university-landscape-universities-schools-159490.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: 'Geraldine Blackmon was murdered in 1996. The case went cold for nearly 30 years. In July 2025, the Hopkins County Sheriff\'s Office announced a major breakthrough and an arrest — proving that even decades cannot erase the truth.', statusText: 'Solved 2025 · Arrest after 29 years', statusType: 'solved' },
+    { id: 's6', category: 'solved', title: 'Terri McAdams · 39 Years', badge: '40-YEAR WAIT', date: '1985–2024/25', location: 'Arlington, Texas', image: 'https://images.pexels.com/photos/259915/pexels-photo-259915.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2', desc: '26-year-old Terri McAdams was murdered in her Arlington apartment in 1985. Nearly four decades later, advances in DNA technology and relentless detective work identified her killer. The breakthrough was announced during the city\'s 2025 State of the City address.', statusText: 'Solved 2024 · Announced 2025', statusType: 'solved' }
+  ];
+
+  // Render cards
+  function renderCases() {
+    const unsolvedGrid = document.getElementById('unsolvedGrid');
+    const solvedGrid = document.getElementById('solvedGrid');
+    unsolvedGrid.innerHTML = '';
+    solvedGrid.innerHTML = '';
+    
+    casesData.forEach(caseItem => {
+      const card = createCardElement(caseItem);
+      if (caseItem.category === 'unsolved') {
+        unsolvedGrid.appendChild(card);
+      } else {
+        solvedGrid.appendChild(card);
+      }
+    });
+  }
+
+  function createCardElement(c) {
+    const cardDiv = document.createElement('div');
+    cardDiv.className = 'card';
+    cardDiv.dataset.id = c.id;
+    
+    const imgDiv = document.createElement('div');
+    imgDiv.className = 'card-img';
+    imgDiv.style.backgroundImage = `linear-gradient(0deg, rgba(0,0,0,0.5), rgba(0,0,0,0.2)), url('${c.image}')`;
+    const badge = document.createElement('span');
+    badge.className = 'mystery-badge';
+    badge.innerHTML = `<i class="fas fa-tag"></i> ${c.badge}`;
+    imgDiv.appendChild(badge);
+    
+    const contentDiv = document.createElement('div');
+    contentDiv.className = 'card-content';
+    
+    const title = document.createElement('h3');
+    title.textContent = c.title;
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.innerHTML = `<span><i class="far fa-calendar-alt"></i> ${c.date}</span><span><i class="fas fa-map-marker-alt"></i> ${c.location}</span>`;
+    const desc = document.createElement('p');
+    desc.textContent = c.desc;
+    const status = document.createElement('div');
+    status.className = `status ${c.statusType}`;
+    status.innerHTML = c.statusType === 'unsolved' ? '<i class="fas fa-times-circle"></i> ' : '<i class="fas fa-check-circle"></i> ';
+    status.innerHTML += c.statusText;
+    
+    // Admin controls (edit/delete)
+    const adminControls = document.createElement('div');
+    adminControls.className = 'admin-controls';
+    adminControls.style.display = 'none'; // hidden by default, shown in admin mode
+    const editBtn = document.createElement('button');
+    editBtn.innerHTML = '<i class="fas fa-edit"></i>';
+    editBtn.style.background = 'none'; editBtn.style.border = 'none'; editBtn.style.color = '#b89a6a'; editBtn.style.cursor = 'pointer';
+    editBtn.onclick = (e) => { e.stopPropagation(); editCase(c.id); };
+    const deleteBtn = document.createElement('button');
+    deleteBtn.innerHTML = '<i class="fas fa-trash"></i>';
+    deleteBtn.style.background = 'none'; deleteBtn.style.border = 'none'; deleteBtn.style.color = '#c06050'; deleteBtn.style.cursor = 'pointer';
+    deleteBtn.onclick = (e) => { e.stopPropagation(); deleteCase(c.id); };
+    adminControls.appendChild(editBtn);
+    adminControls.appendChild(deleteBtn);
+    
+    contentDiv.appendChild(title);
+    contentDiv.appendChild(meta);
+    contentDiv.appendChild(desc);
+    contentDiv.appendChild(status);
+    contentDiv.appendChild(adminControls);
+    cardDiv.appendChild(imgDiv);
+    cardDiv.appendChild(contentDiv);
+    
+    return cardDiv;
+  }
+
+  // Admin functions
+  function generateId() { return Date.now() + '-' + Math.random().toString(36); }
+  
+  function addCase(caseData) {
+    const newCase = { ...caseData, id: generateId() };
+    casesData.push(newCase);
+    renderCases();
+  }
+
+  function deleteCase(id) {
+    if (confirm('Delete this case permanently?')) {
+      casesData = casesData.filter(c => c.id !== id);
+      renderCases();
+    }
+  }
+
+  function editCase(id) {
+    const c = casesData.find(c => c.id === id);
+    if (!c) return;
+    // Populate form (simplified - would need more fields)
+    document.getElementById('caseTitle').value = c.title;
+    document.getElementById('caseBadge').value = c.badge;
+    document.getElementById('caseDate').value = c.date;
+    document.getElementById('caseLocation').value = c.location;
+    document.getElementById('caseImage').value = c.image;
+    document.getElementById('caseDesc').value = c.desc;
+    document.getElementById('caseStatus').value = c.statusText;
+    document.getElementById('caseStatusType').value = c.statusType;
+    document.getElementById('caseCategory').value = c.category;
+    // Scroll to admin panel
+    document.getElementById('adminPanel').classList.add('active');
+    // Change submit to update? For simplicity, we'll just delete and re-add or implement full edit later. For now alert.
+    alert('Edit not fully implemented in this demo. Delete and re-add, or modify the data array directly.');
+  }
+
+  // Toggle admin controls visibility
+  let adminMode = false;
+  function toggleAdminMode() {
+    adminMode = !adminMode;
+    document.querySelectorAll('.admin-controls').forEach(el => el.style.display = adminMode ? 'block' : 'none');
+    document.getElementById('adminToggleBtn').style.background = adminMode ? '#b89a6a' : 'rgba(0,0,0,0.5)';
+    document.getElementById('adminToggleBtn').style.color = adminMode ? '#0a0a0f' : '#b89a6a';
+  }
+
+  // Initialize
+  renderCases();
+
+  // Event listeners
+  document.getElementById('adminToggleBtn').addEventListener('click', () => {
+    document.getElementById('adminPanel').classList.toggle('active');
+  });
+  
+  document.getElementById('secretAdminTrigger').addEventListener('dblclick', () => {
+    toggleAdminMode();
+    alert('Admin mode ' + (adminMode ? 'enabled' : 'disabled'));
+  });
+
+  document.getElementById('addCaseForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const newCase = {
+      category: document.getElementById('caseCategory').value,
+      title: document.getElementById('caseTitle').value,
+      badge: document.getElementById('caseBadge').value,
+      date: document.getElementById('caseDate').value,
+      location: document.getElementById('caseLocation').value,
+      image: document.getElementById('caseImage').value || 'https://images.pexels.com/photos/247791/pexels-photo-247791.png',
+      desc: document.getElementById('caseDesc').value,
+      statusText: document.getElementById('caseStatus').value,
+      statusType: document.getElementById('caseStatusType').value
+    };
+    addCase(newCase);
+    e.target.reset();
+    document.getElementById('adminPanel').classList.remove('active');
+  });
+
+  document.getElementById('showDataBtn').addEventListener('click', () => {
+    const output = document.getElementById('dataOutput');
+    output.style.display = 'block';
+    output.textContent = JSON.stringify(casesData, null, 2);
+  });
+
+  // Double-click eye in footer to toggle admin controls
+  console.log('Double-click the eye icon in the footer to enable edit/delete buttons on cards.');
+</script>
+</body>
+</html>
